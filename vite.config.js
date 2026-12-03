@@ -4,7 +4,7 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/react_redux-crud/',
+  base: '/react_redux_crud/',
 
   devtools: {
     // Remove this `apply` property to enable devtools for build as well
